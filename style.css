@@ -1,0 +1,240 @@
+/* --- إعدادات الألوان العامة --- */
+:root {
+    --pink-light: #FFF0F5;    /* وردي فاتح جداً للخلفيات */
+    --pink-main: #F8C8DC;     /* الوردي الأساسي للبراند */
+    --pink-dark: #D47FA6;     /* وردي غامق للنصوص والأزرار */
+    --white: #ffffff;
+    --text-color: #444444;
+}
+
+/* --- تنسيق الصفحة الأساسي --- */
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Roboto, sans-serif;
+    background-color: var(--white);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+/* --- الهيدر (رأس الصفحة) --- */
+header {
+    background-color: var(--white);
+    padding: 20px 0;
+    text-align: center;
+    border-bottom: 1px solid var(--pink-light);
+}
+
+header h1 {
+    margin: 0;
+    color: var(--pink-dark);
+    letter-spacing: 6px;
+    font-size: 2.5rem;
+    font-weight: 300;
+}
+
+header p {
+    margin: 5px 0 0;
+    font-size: 0.9rem;
+    color: #888;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* --- القائمة (Navigation) --- */
+nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    background-color: var(--white);
+    margin: 10px 0;
+}
+
+nav ul li {
+    margin: 0 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: var(--text-color);
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: var(--pink-main);
+}
+
+/* --- قسم الترحيب (Hero Section) --- */
+#home {
+    background-color: var(--pink-light);
+    padding: 100px 20px;
+    text-align: center;
+}
+
+#home h2 {
+    color: var(--pink-dark);
+    font-size: 2.2rem;
+    margin-bottom: 20px;
+}
+
+/* --- شبكة المنتجات (Product Grid) --- */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    padding: 50px 10%;
+}
+
+article {
+    background-color: var(--white);
+    padding: 20px;
+    border: 1px solid var(--pink-light);
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+article:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(248, 200, 220, 0.2);
+    border-color: var(--pink-main);
+}
+
+article img {
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 15px;
+    border-radius: 4px;
+}
+
+article h3 {
+    font-size: 1.1rem;
+    margin: 10px 0;
+}
+
+article strong {
+    display: block;
+    color: var(--pink-dark);
+    font-size: 1.2rem;
+    margin: 10px 0;
+}
+
+/* --- الأزرار --- */
+button {
+    background-color: var(--pink-main);
+    color: var(--white);
+    border: none;
+    padding: 12px 30px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    border-radius: 25px;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background-color: var(--pink-dark);
+}
+
+/* --- قسم التواصل --- */
+#contact {
+    padding: 80px 10%;
+    background-color: var(--white);
+    text-align: center;
+}
+
+form {
+    max-width: 500px;
+    margin: 0 auto;
+    text-align: right;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border: 1px solid var(--pink-light);
+    border-radius: 4px;
+    font-family: inherit;
+}
+
+/* --- التذييل (Footer) --- */
+footer {
+    background-color: var(--pink-light);
+    padding: 40px 0;
+    text-align: center;
+    font-size: 0.8rem;
+    color: #999;
+}
+
+footer a {
+    color: var(--pink-dark);
+    text-decoration: none;
+    margin: 0 10px;
+}
+@media (max-width: 1023px) {
+  header {
+    margin-left: 1rem;
+    margin-right: 1rem;
+  }
+  .hero {
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+  }
+  .heroImg {
+    width: 400px;
+  }
+  .name,
+  .title {
+    font-size: 2rem;
+  }
+  .arrow {
+    display: none;
+  }
+  .aboutMe {
+    flex-direction: column-reverse;
+    align-items: center;
+    gap: 2rem;
+  }
+  .textContainer {
+    align-items: center;
+    margin: 0rem 5rem;
+    gap: 1rem;
+  }
+  .aboutName,
+  .aboutTitle {
+    font-size: 2rem;
+  }
+  .light {
+    width: 60px;
+  }
+  .aboutMeImg {
+    width: 400px;
+  }
+  .works {
+    padding: 0;
+  }
+  .worksContainer {
+    padding: 5rem 0rem;
+    gap: 3rem;
+  }
+  .projectTitle {
+    margin-left: 1rem;
+  }
+  .works ul {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  .contactContainer {
+    margin: 10rem 5rem;
+    gap: 2rem;
+  }
+  .contact {
+    flex-direction: column;
+    gap: 1rem;
+    margin-right: 0;
+  }
+}
